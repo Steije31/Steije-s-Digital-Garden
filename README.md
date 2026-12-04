@@ -256,8 +256,13 @@ Uiteindelijk niet mijn idee helemaal kunnen uitwerken omdat ik geen tijd meer ha
 
 30/11
 
-- Formulier begin
+- Formulier practicum
+
+<img width="500" height="200" alt="Screenshot 2026-11-30 113516" src="https://github.com/user-attachments/assets/ed405378-3ee7-4e2b-b612-7c526799ac2d" />
+
+
 - Cookie melding onderzoek paradiso
+
 
 Checkout:
 
@@ -268,6 +273,15 @@ Wat zijn heading elementen en hoe horen deze 'genest' te worden?
 Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 
 2/12
+
+Responsive grid + grid-areas practicum:
+
+<img width="450" height="350" alt="Screenshot 2026-12-02 121127" src="https://github.com/user-attachments/assets/b8682e47-035b-4742-89d8-17a79989f207" />
+<img width="450" height="350" alt="Screenshot 2026-12-02 115822" src="https://github.com/user-attachments/assets/edb93991-5343-4ed9-a9ce-0704222cc91c" />
+<img width="450" height="350" alt="Screenshot 2026-12-02 115540" src="https://github.com/user-attachments/assets/d40fc107-1c91-48ab-a034-cb4ba41975a2" />
+
+
+
 
 Checkout:
 
