@@ -187,8 +187,46 @@
 
     <!-- FOOTER -->
     <footer>
-      <p></p>
-      <p></p>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="91294669-e4da-42a5-ba20-0cec536e3f4e"
+        />
+
+        <fieldset class="contact-form">
+          <legend>Send a message</legend>
+
+          <label for="name">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your email address"
+            required
+          />
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Write your message..."
+            rows="5"
+            required
+          ></textarea>
+
+          <button type="submit">Send message</button>
+        </fieldset>
+      </form>
     </footer>
   </body>
 </html>
