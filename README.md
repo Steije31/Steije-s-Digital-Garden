@@ -297,8 +297,32 @@ Uiteindelijk lukte het wel om ideeën in code om te zetten maar makkelijk was he
 De practicums waren handig aangezien het kon worden toegepast om mijn site.
 Uiteindelijk niet mijn idee helemaal kunnen uitwerken omdat ik geen tijd meer had en mijn codeer skills niet goed genoeg zijn om het snel te kunnen doen. Verder wel tevreden met hoe het er uiteindelijk uit ziet.
 
+30/11
+
+- Formulier begin
+- Cookie melding onderzoek paradiso
+
+Checkout:
+
+Wat zijn HTML landmark role elements?
+
+Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+
+Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 
 
+2/12
+
+Checkout:
+
+Wat is een wireflow en wat heb je er aan?
+Een tekening van een pagina die de interactie toont en wat er gebeurt na de interactie.
+
+Wat zijn dark UX patterns? Geef drie voorbeelden...
+Dingen die misleidend zijn, 
+
+
+4/12
 
 
 
