@@ -27,8 +27,12 @@ body {
   color: var(--color);
 }
 
-#theme-toggle {
-  display: none;
+#theme-toggle,
+#rules-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
 
 body:has(#theme-toggle:checked) {
@@ -97,10 +101,6 @@ main {
   text-align: center;
 }
 
-#rules-toggle {
-  display: none;
-}
-
 .rules-button {
   display: block;
   width: fit-content;
@@ -141,7 +141,7 @@ main {
   aspect-ratio: 1;
   margin: 20px auto;
   background: #252525;
-  border: 5px solid #252525;
+  border: 10px solid #252525;
 }
 
 .vakje {
@@ -186,6 +186,7 @@ main {
   border-left: 25px solid transparent;
   border-right: 25px solid transparent;
   border-bottom: 45px solid #c5b77c;
+  filter: drop-shadow(0 0 2px #000000);
 }
 
 /*afgeronde rechthoek */
@@ -241,4 +242,31 @@ main {
   cursor: pointer;
   font-family: inherit;
   font-size: 1rem;
+}
+
+/* Laat zien welk element geselecteerd is met het toetsenbord */
+:focus-visible {
+  outline: 3px solid #d6a943;
+  outline-offset: 3px;
+}
+
+#theme-toggle:focus-visible + label,
+#rules-toggle:focus-visible + label {
+  outline: 3px solid #d6a943;
+  outline-offset: 5px;
+}
+
+.grens-rechts {
+  border-right: 2px solid #252525;
+}
+
+.grens-links {
+  border-left: 2px solid #252525;
+}
+.grens-onder {
+  border-bottom: 2px solid #252525;
+}
+
+.grens-boven {
+  border-top: 2px solid #252525;
 }

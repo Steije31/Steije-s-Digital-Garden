@@ -260,9 +260,7 @@ Uiteindelijk niet mijn idee helemaal kunnen uitwerken omdat ik geen tijd meer ha
 
 <img width="500" height="200" alt="Screenshot 2026-11-30 113516" src="https://github.com/user-attachments/assets/ed405378-3ee7-4e2b-b612-7c526799ac2d" />
 
-
 - Cookie melding onderzoek paradiso
-
 
 Checkout:
 
@@ -280,9 +278,6 @@ Responsive grid + grid-areas practicum:
 <img width="450" height="350" alt="Screenshot 2026-12-02 115822" src="https://github.com/user-attachments/assets/edb93991-5343-4ed9-a9ce-0704222cc91c" />
 <img width="450" height="350" alt="Screenshot 2026-12-02 115540" src="https://github.com/user-attachments/assets/d40fc107-1c91-48ab-a034-cb4ba41975a2" />
 
-
-
-
 Checkout:
 
 Wat is een wireflow en wat heb je er aan?
@@ -292,3 +287,64 @@ Wat zijn dark UX patterns? Geef drie voorbeelden...
 Dingen die misleidend zijn,
 
 4/12
+
+4/12
+
+(Feedback retro)
+
+<img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/e3ae7b55-12c6-4800-92c4-157cab536cdd" />
+Html Check
+
+<img width="961" height="777" alt="Screenshot 2026-12-04 104216" src="https://github.com/user-attachments/assets/52b1d562-76a6-4b83-b8cf-3c38993e4389" />
+<img width="1076" height="607" alt="image" src="https://github.com/user-attachments/assets/06689d8f-bd92-4383-b1b7-323ed95ad533" />
+Visual research gedaan voor de stijl die ik wil gaan gebruiken. Geleerd wat de stijl maakt zo als hij is en hoe ik dit kan toepassen op mijn site.
+
+Checkout:
+Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
+Welke dingen vielen je op?
+Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
+
+7/12
+
+Bi-Weekly geek opdracht gedaan
+
+toegangelijkheid getest, toetsenbord en screenreader. Er kwam uit dat nog niet alles te selecteren was met het toetsenbord dus dat ga ik nu aanpassen.
+
+Practicum position+dialogs:
+
+<img width="775" height="437" alt="Screenshot 2026-12-10 131608" src="https://github.com/user-attachments/assets/5a4cbef7-1455-446a-be79-35fe917339c7" />
+<img width="871" height="407" alt="Screenshot 2026-12-10 131354" src="https://github.com/user-attachments/assets/7b260d41-da37-4399-bc2c-57935c17d6d5" />
+<img width="1118" height="327" alt="Screenshot 2026-12-10 131301" src="https://github.com/user-attachments/assets/da13da25-fd1e-4d65-92f6-9455224a35b4" />
+<img width="840" height="565" alt="Screenshot 2026-12-10 131856" src="https://github.com/user-attachments/assets/30a9a72d-abe3-42b6-9e63-f609e02439e6" />
+<img width="793" height="506" alt="Screenshot 2026-12-10 131833" src="https://github.com/user-attachments/assets/b658d321-01f7-465c-8ece-7997bfc5bbf8" />
+<img width="716" height="461" alt="Screenshot 2026-12-10 131702" src="https://github.com/user-attachments/assets/3e816db6-baa0-4f8a-b608-53ed8eaa8936" />
+<img width="555" height="363" alt="Screenshot 2026-12-10 132601" src="https://github.com/user-attachments/assets/930550dc-6148-4e62-9db3-322b229462c1" />
+<img width="585" height="418" alt="Screenshot 2026-12-10 132605" src="https://github.com/user-attachments/assets/5195609e-ea27-4e8a-bf9d-da8b3f75b156" />
+<img width="713" height="727" alt="Screenshot 2026-12-10 133608" src="https://github.com/user-attachments/assets/7350b272-3508-492e-a2d8-d9694391397e" />
+
+Checkout:
+Waar staat WCAG en A11y voor?
+
+Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+
+Met welke beperking rekening houden vind je het meest lastig?
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
+
+9/12 - 10/12
+
+Aanpassing gemaakt voor de toegankelijkheid:
+
+<img width="757" height="575" alt="Screenshot 2026-12-10 141744" src="https://github.com/user-attachments/assets/286c766a-f012-4671-9320-6f3c9ae5a587" />
+<img width="927" height="757" alt="Screenshot 2026-12-10 132850" src="https://github.com/user-attachments/assets/d6dafaee-6fea-4cdc-8fb2-e75d21691841" />
+<img width="151" height="146" alt="Screenshot 2026-12-10 135058" src="https://github.com/user-attachments/assets/536b1c39-e28f-45d9-901a-1ea7deeb33b8" />
+
+Before:
+<img width="787" height="683" alt="Screenshot 2026-12-10 160853" src="https://github.com/user-attachments/assets/6c8f0201-3564-474b-adc9-be9bd85fac4e" />
+
+After:
+<img width="737" height="706" alt="Screenshot 2026-12-10 171813" src="https://github.com/user-attachments/assets/fa78d80b-cec7-4020-85eb-9589ea5d8ab2" />
+
+Ik heb om de driehoek een shadow gezet zodat hij beter zichtbaar is en er meer contrast is met de achtergrond.
+
+Na het bekijken van mijn site met een kleurenblind filter zag ik dat het speelbord met de kleuren niet te zien is, dus ik heb dat aangepast door de verschillende kamers te scheiden met een dikkere border waardoor het nu duidelijk is ook al zie je geen kleur. In de html bij de clues heb ik sommige clues die het over de kleur hadden erbij gezet bvb rechts onder.

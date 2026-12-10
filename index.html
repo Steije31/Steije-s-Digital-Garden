@@ -6,8 +6,9 @@
     <title>Murdoku - The Murder Files</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-
   <body>
+    <main id="main-content"></main>
+
     <!-- HEADER -->
     <header>
       <h1>MURDOKU</h1>
@@ -44,49 +45,52 @@
           <!-- Rij 1 -->
           <div class="vakje b"></div>
           <div class="vakje b"><span class="cirkel"></span></div>
-          <div class="vakje b"><span class="driehoek"></span></div>
-          <div class="vakje e"><span class="cirkel"></span></div>
+          <div class="vakje b grens-rechts"><span class="driehoek"></span></div>
+          <div class="vakje e grens-links"><span class="cirkel"></span></div>
           <div class="vakje e"></div>
           <div class="vakje e"></div>
-
           <!-- Rij 2 -->
-          <div class="vakje b"></div>
-          <div class="vakje b"></div>
-          <div class="vakje b"></div>
-          <div class="vakje e"></div>
+          <div class="vakje b grens-onder"></div>
+          <div class="vakje b grens-onder"></div>
+          <div class="vakje b grens-rechts grens-onder"></div>
+          <div class="vakje e grens-links grens-onder"></div>
           <div class="vakje e"></div>
           <div class="vakje e"><span class="cirkel"></span></div>
 
           <!-- Rij 3 -->
-          <div class="vakje c"></div>
-          <div class="vakje c"></div>
-          <div class="vakje c"></div>
-          <div class="vakje c"><span class="cirkel"></span></div>
-          <div class="vakje e"></div>
-          <div class="vakje e"><span class="cirkel"></span></div>
+          <div class="vakje c grens-boven"></div>
+          <div class="vakje c grens-boven"></div>
+          <div class="vakje c grens-boven"></div>
+          <div class="vakje c grens-boven grens-rechts">
+            <span class="cirkel"></span>
+          </div>
+          <div class="vakje e grens-links grens-onder"></div>
+          <div class="vakje e grens-onder"><span class="cirkel"></span></div>
 
           <!-- Rij 4 -->
-          <div class="vakje c"><span class="cirkel"></span></div>
-          <div class="vakje c"></div>
-          <div class="vakje c"><span class="cirkel"></span></div>
-          <div class="vakje c"></div>
-          <div class="vakje d"></div>
-          <div class="vakje d"></div>
+          <div class="vakje c grens-onder"><span class="cirkel"></span></div>
+          <div class="vakje c grens-onder"></div>
+          <div class="vakje c grens-onder"><span class="cirkel"></span></div>
+          <div class="vakje c grens-onder grens-rechts"></div>
+          <div class="vakje d grens-links grens-boven"></div>
+          <div class="vakje d grens-boven"></div>
 
           <!-- Rij 5 -->
-          <div class="vakje a"></div>
-          <div class="vakje a"><span class="cirkel"></span></div>
-          <div class="vakje a"></div>
-          <div class="vakje a"><span class="cirkel"></span></div>
-          <div class="vakje d"></div>
+          <div class="vakje a grens-boven"></div>
+          <div class="vakje a grens-boven"><span class="cirkel"></span></div>
+          <div class="vakje a grens-boven"></div>
+          <div class="vakje a grens-boven grens-rechts">
+            <span class="cirkel"></span>
+          </div>
+          <div class="vakje d grens-links"></div>
           <div class="vakje d"><span class="rechthoek"></span></div>
 
           <!-- Rij 6 -->
           <div class="vakje a"><span class="cirkel"></span></div>
           <div class="vakje a"><span class="cirkel"></span></div>
           <div class="vakje a"></div>
-          <div class="vakje a"><span class="cirkel"></span></div>
-          <div class="vakje d"></div>
+          <div class="vakje a grens-rechts"><span class="cirkel"></span></div>
+          <div class="vakje d grens-links"></div>
           <div class="vakje d"><span class="cirkel"></span></div>
         </div>
       </section>
@@ -146,7 +150,7 @@
           <article class="suspect-card">
             <div class="portrait"></div>
             <h3>Erdem</h3>
-            <p>Was in de kamer met de rode vakjes.</p>
+            <p>Was in de kamer met de rode vakjes.(Kamer links onder.)</p>
           </article>
 
           <article class="suspect-card">
@@ -170,12 +174,14 @@
           <article class="suspect-card">
             <div class="portrait"></div>
             <h3>Tristan</h3>
-            <p>Bevond zich in de kamer met de blauwe vakjes.</p>
+            <p>
+              Bevond zich in de kamer met de blauwe vakjes.(Kamer rechts boven)
+            </p>
           </article>
 
           <article class="suspect-card victim">
             <div class="portrait"></div>
-            <h3>Alkan</h3>
+            <h3>Alkan 💀</h3>
             <p>
               Het slachtoffer. Bevind zich in het laatst overgebleven vakje.
               Samen met de moordenaar.
