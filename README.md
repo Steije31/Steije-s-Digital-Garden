@@ -348,3 +348,7 @@ After:
 Ik heb om de driehoek een shadow gezet zodat hij beter zichtbaar is en er meer contrast is met de achtergrond.
 
 Na het bekijken van mijn site met een kleurenblind filter zag ik dat het speelbord met de kleuren niet te zien is, dus ik heb dat aangepast door de verschillende kamers te scheiden met een dikkere border waardoor het nu duidelijk is ook al zie je geen kleur. In de html bij de clues heb ik sommige clues die het over de kleur hadden erbij gezet bvb rechts onder.
+
+11/12
+
+<img width="737" height="500" alt="Screenshot 2026-12-10 171813" src="images/Evaluatie sprint 2.jpeg" />
